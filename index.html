@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f7ff" />
+    <title>Memory Game</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <style>
+      .score {
+        flex-basis: 100%;
+        color: #555970;
+        font-size: 16px;
+        font-weight: 750;
+        text-align: center;
+      }
+
+      .score-value {
+        color: #5b52d4;
+      }
+
+      .game-zone:has(#game-zone-title.hidden) .score.hidden {
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <header class="heading">
+        <p class="eyebrow">Diqqat va xotira mashqi</p>
+        <h1>Memory Game</h1>
+        <p class="subtitle">Maydon o‘lchamini tanlang va o‘yinni boshlang.</p>
+      </header>
+
+      <section class="setup" id="setup" aria-label="O‘yin sozlamalari">
+        <div class="options">
+          <p class="field-label">Maydon o‘lchami</p>
+          <div
+            class="sizes"
+            role="group"
+            aria-label="Maydon o‘lchamini tanlang"
+          >
+            <button
+              class="size-button"
+              type="button"
+              value="4"
+              aria-pressed="true"
+            >
+              4 × 4
+            </button>
+            <button
+              class="size-button"
+              type="button"
+              value="8"
+              aria-pressed="false"
+            >
+              8 × 8
+            </button>
+          </div>
+        </div>
+        <button id="start" class="play-button" type="button">
+          O‘ynashni boshlash
+        </button>
+      </section>
+
+      <div class="game-zone" id="game-zone" aria-label="O‘yin maydoni">
+        <div class="score hidden" id="score" aria-live="polite">
+          Score: <span class="score-value" id="score-value">0</span>
+        </div>
+        <div class="empty-state">
+          <div id="game-zone-title">
+            <div class="empty-icon" aria-hidden="true">✦</div>
+
+            <h2>O‘yin maydoni tayyor</h2>
+            <p>
+              O‘lchamni tanlang va boshlash tugmasini bosing. Kartalar shu yerda
+              ko‘rsatiladi.
+            </p>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script defer type="module" src="./js/app.js"></script>
+  </body>
+</html>
