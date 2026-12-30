@@ -1,5 +1,6 @@
 const sizeButtons = document.getElementsByClassName("size-button");
 const startBtn = document.getElementById("start");
+
 const gameZone = document.getElementById("game-zone");
 const setup = document.getElementById("setup");
 const gameZoneTitle = document.getElementById("game-zone-title");
